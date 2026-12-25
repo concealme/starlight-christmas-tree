@@ -1,0 +1,8 @@
+[
+  {"id":"tennis","dir":"card/tennis","labels":["伯克希尔网球场","蓝字明信片与红色手写邀请"],"peg":{"t":0.495,"a":0,"r":0.195,"lean":-0.065,"anchor":0.374}},
+  {"id":"biarritz","dir":"card/biarritz","labels":["比亚里茨海岸灯塔","Out of Office 手写留言与邮戳"],"peg":{"t":0.79,"a":0.09,"r":0.28,"lean":0.08,"anchor":0.775}},
+  {"id":"pond","dir":"card/pond","labels":["深绿池塘与倒影","米白底池塘剪影"],"peg":{"t":0.351,"a":0.78,"r":0.247,"lean":0.095,"anchor":0.202,"scale":0.85,"viewerScale":0.8}},
+  {"id":"seaside","dir":"card/seaside","mode":"unfold","format":"jpg","labels":["海滨邮票封面","海边合影与邮票剪影"],"peg":{"t":0.635,"a":0.83,"r":0.265,"lean":0.083,"anchor":0.598,"scale":0.97,"viewerScale":0.84}},
+  {"id":"capture","dir":"card/capture","mode":"unfold","transition":"fade","autoOpen":false,"format":"png","labels":["合上的牛皮纸礼盒","拉开双层抽屉的文具礼盒"],"peg":{"t":0.355,"a":-0.86,"r":0.245,"lean":-0.09,"anchor":0.346,"scale":0.84,"viewerScale":0.76}},
+  {"id":"contax","dir":"card/contax","mode":"camera","format":"png","labels":["银色 CONTAX T2 相机"],"peg":{"t":0.807,"a":0.73,"r":0.31,"lean":-0.09,"anchor":0.796,"scale":0.87,"viewerScale":0.76}}
+]

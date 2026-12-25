@@ -1,0 +1,27 @@
+#envelope{position:fixed;transform:translate(-50%,-50%) rotate(-5deg);padding:0;border:none;background:none;cursor:pointer;touch-action:manipulation;filter:drop-shadow(0 6px 6px #30070499) drop-shadow(0 0 12px #ffbd6d77)}
+#envelope svg{display:block;width:100%;overflow:visible;transition:transform .3s}
+#envelope:focus-visible{outline:2px solid #ffdc91;outline-offset:7px}
+@media(hover:hover){#envelope:hover svg{transform:scale(1.055) rotate(3deg)}}
+#letter{position:fixed;inset:0;margin:auto;border:none;padding:0;background:none;overflow:visible;width:min(90vw,580px);height:min(80vh,820px);height:min(80dvh,820px,calc(100dvh - 100px - 2 * max(env(safe-area-inset-top),env(safe-area-inset-bottom))));max-height:none;max-width:none;color:#492e21}
+#letter::backdrop{background:#01130ecc;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#foldLetter{position:absolute;right:-6px;top:-46px;width:44px;height:44px;color:#ffe8b9;background:transparent;cursor:pointer;border:0;font:30px/1 Georgia,serif}
+.stationery{position:relative;height:100%;padding:21px 20px;border-radius:3px;box-shadow:inset 0 0 32px #9c581b57,0 12px 60px #0009;background:radial-gradient(ellipse at 45% 42%,#fff9e8aa,#fff4d744 65%,#bb804533),linear-gradient(102deg,#ecd09c,#f8ebce 18%,#efdeb8 64%,#f7e7c8)}
+.stationery::before,.stationery::after{content:"";position:absolute;pointer-events:none}
+.stationery::before{inset:0;filter:url(#paperNoise);opacity:.22;mix-blend-mode:multiply}
+.stationery::after{inset:9px;border:1px solid #aa773a85;outline:1px solid #aa773a55;outline-offset:3px}
+#letterScroll{height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:none;outline:none;padding:0 clamp(6px,3vw,32px);font:clamp(17px,2.3vw,20px)/1.95 'Kaiti SC',KaiTi,STKaiti,'Songti SC',serif;overflow-wrap:anywhere}
+#letterScroll::-webkit-scrollbar{display:none}
+#letterScroll p{margin:0 0 .975em;white-space:pre-wrap;background:repeating-linear-gradient(transparent 0 calc(1.95em - 1px),#995f2a2b calc(1.95em - 1px) 1.95em)}
+#letterScroll p:first-child{font-size:1.28em;color:#842d23;background:none;letter-spacing:.05em;margin-bottom:.4em}
+#letterScroll article{text-align:center}
+#letterScroll p+p{font-size:clamp(15px,4.55vw,19px)}
+#letterScroll p:last-child{font-size:.9em;color:#842d23;background:none;margin-bottom:.45em}
+.bough{display:block;width:116px;margin:4px auto 8px}
+.finis{text-align:center;color:#98552e;font-size:1.2em}
+#letterTrack{position:absolute;right:15px;top:26px;bottom:26px;width:4px;background:#94572822;border-radius:5px}
+#letterThumb{background:#99603cbb;width:100%;border-radius:5px}
+@media(max-height:480px){#letter{height:calc(100vh - 36px);width:min(78vw,580px)}#foldLetter{right:-46px;top:0}.bough{width:80px}}
+@media(prefers-reduced-motion:no-preference){
+ #letter[open] .stationery{animation:unseal .5s cubic-bezier(.2,.72,.23,1)}
+ @keyframes unseal{from{opacity:0;transform:translateY(12%) scale(.7) rotate(-4deg)}}
+}

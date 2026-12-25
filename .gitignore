@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+*.mp3
+*.m4a
+*.aac
+*.wav
+*.mp4
+*.mov
+.env*
+/星光相册-手机版.html
+/星光相册-iPhone预览.html

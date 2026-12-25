@@ -1,0 +1,46 @@
+<button id="envelope" type="button" aria-label="拆开圣诞来信" aria-haspopup="dialog" hidden>
+<svg viewBox="0 0 360 232" aria-hidden="true">
+ <defs>
+  <linearGradient id="vellum" x2=".25" y2="1"><stop stop-color="#fff3cd"/><stop offset=".55" stop-color="#efdaae"/><stop offset="1" stop-color="#c99961"/></linearGradient>
+  <linearGradient id="flap" x2=".2" y2="1"><stop stop-color="#ffefcf"/><stop offset="1" stop-color="#e4c087"/></linearGradient>
+  <radialGradient id="wax" cx=".32" cy=".21" r=".83"><stop stop-color="#fc8770"/><stop offset=".28" stop-color="#cd3628"/><stop offset=".77" stop-color="#8b1515"/><stop offset=".94" stop-color="#5a090b"/><stop offset="1" stop-color="#bf4430"/></radialGradient>
+  <filter id="paperNoise"><feTurbulence type="fractalNoise" baseFrequency=".57" numOctaves="3" stitchTiles="stitch"/></filter>
+  <filter id="lip" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dy="4" dx="1" stdDeviation="3" flood-color="#49200b" flood-opacity=".55"/></filter>
+  <g id="pine" fill="none" stroke-linecap="round">
+   <path d="M0 1Q30 -3 76 0" stroke="#724621" stroke-width="2"/>
+   <path d="M0 0L22 -6M6 0L24 5M12 0L30 -9M14 0L32 9M22 0L40 -11M23 0L44 10M32 0L50 -13M35 0L55 12M43 0L61 -13M45 0L68 11M55 0L72 -10M56 0L77 8M65 0L85 -4M64 0L85 4" stroke="#274d35" stroke-width="3"/>
+   <path d="M2 0L24 -3M14 0L36 5M20 0L41 -6M29 0L48 6M37 0L57 -7M43 0L68 6M54 0L74 -6M56 0L81 3" stroke="#8b9350" stroke-width="2"/>
+  </g>
+  <g id="sprig">
+   <use href="#pine" transform="rotate(-29)"/><use href="#pine" transform="translate(17 -9) rotate(-4) scale(.7)"/><use href="#pine" transform="translate(14 -8) rotate(-58) scale(.64)"/>
+   <g fill="#b62b20" stroke="#781f17"><circle cx="39" cy="-24" r="6"/><circle cx="31" cy="-17" r="5"/><circle cx="42" cy="-13" r="5.5"/></g>
+   <path d="M36 -26h2M29 -19h1M40 -15h1" stroke="#ffbd85" stroke-width="2" stroke-linecap="round"/>
+  </g>
+ </defs>
+ <rect x="2" y="2" width="356" height="228" rx="5" fill="url(#vellum)" stroke="#b6793a" stroke-width="3"/>
+ <path d="M3 227L161 97Q180 85 199 97L357 227Z" fill="url(#flap)" stroke="#b3824e" stroke-width="2"/>
+ <path d="M4 5H356L193 137Q180 146 167 137Z" fill="url(#vellum)" filter="url(#lip)"/>
+ <path d="M14 5L173 131Q180 137 187 131L346 5M11 224L140 122M349 224L220 122" stroke="#af7642" fill="none" stroke-width="1.6"/>
+ <rect x="5" y="5" width="350" height="221" filter="url(#paperNoise)" opacity=".28" style="mix-blend-mode:multiply"/>
+ <use href="#sprig" transform="translate(174 125) rotate(178) scale(1.18)"/><use href="#sprig" transform="translate(185 120) scale(1.28)"/>
+ <g transform="translate(180 124)" filter="url(#lip)">
+  <path d="M-39 -7Q-40 -25 -25 -31Q-10 -44 6 -39Q25 -40 33 -23Q46 -8 38 9Q38 26 21 33Q5 44 -13 37Q-35 34 -37 15Q-45 7 -39 -7" fill="url(#wax)"/>
+  <circle r="31" stroke="#f27b51" stroke-width="2" fill="#761011"/><circle r="28" fill="url(#wax)" stroke="#56080b" stroke-width="2"/>
+ </g>
+ <path d="M112 195H158M202 195H248M180 185Q181 194 190 195Q181 196 180 205Q179 196 170 195Q179 194 180 185" stroke="#8d5929" fill="#8d5929"/>
+</svg>
+</button>
+<dialog id="letter" aria-label="圣诞来信">
+ <button type="button" id="foldLetter" aria-label="收起信纸">×</button>
+ <div class="stationery">
+  <div id="letterScroll" tabindex="0" autofocus role="region" aria-label="信件正文">
+   <svg class="bough" viewBox="-100 -60 200 80" aria-hidden="true">
+    <use href="#sprig" transform="scale(-1 1)"/><use href="#sprig"/>
+    <path d="M0 -8C-42 -48 -45 -8 -3 -6L-14 14M0 -8C42 -48 45 -8 3 -6L14 14" fill="none" stroke="#942822" stroke-width="6"/>
+   </svg>
+   <article><!--LETTER--></article>
+   <div class="finis" aria-hidden="true">✧　❦　✧</div>
+  </div>
+  <div id="letterTrack" hidden aria-hidden="true"><div id="letterThumb"></div></div>
+ </div>
+</dialog>
